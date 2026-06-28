@@ -37,3 +37,16 @@ Kotlin 使用 4 空格缩进，包名保持 `com.github.jetbrains.rssreader` 层
 协作节奏应采用“提问 -> 预测 -> 查代码 -> 解释 -> 小练习”。不要直接长篇讲课；每次聚焦一个概念，先让用户预测文件、类型或执行流程的职责，再引用具体代码验证。解释时明确区分“iOS 已熟悉概念”和“KMP 新概念”，例如用 SwiftUI 的状态驱动 UI 类比 Compose，用 Swift Package/Xcode 工程经验辅助理解 Gradle 和 KMP framework 生成。
 
 优先学习主题包括：Kotlin 与 Swift 的语法差异、KMP source sets、`shared` framework 暴露给 iOS 的机制、Compose Multiplatform 与 SwiftUI 的异同、Ktor 网络层、serialization、MultiplatformSettings、Redux 风格状态流，以及平台专属实现如何接入公共 API。
+
+## graphify
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+When the user types `$graphify`, invoke the `skill` tool with `skill: "graphify"` before doing anything else.
+
+Rules:
+- For codebase questions, first run `graphify query "<question>"` when graphify-out/graph.json exists. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- Dirty graphify-out/ files are expected after hooks or incremental updates; dirty graph files are not a reason to skip graphify. Only skip graphify if the task is about stale or incorrect graph output, or the user explicitly says not to use it.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).

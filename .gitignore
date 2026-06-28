@@ -14,3 +14,6 @@ Pods/
 *.jks
 *yarn.lock
 .kotlin
+graphify-out/
+.graphify-cache/
+*.graph.jsonl
