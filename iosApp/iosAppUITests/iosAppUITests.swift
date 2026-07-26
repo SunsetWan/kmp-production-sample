@@ -1,3 +1,19 @@
+/*
+ Purpose:
+ Provides the XCTest UI-test harness for launching the iOS app and measuring launch performance.
+
+ Architecture / Dependencies:
+ Drives the built iosApp process through XCUIApplication. The current generated smoke and
+ performance cases establish the target lifecycle but do not yet assert feature behavior.
+
+ 用途：
+ 提供 iOS UI 测试入口，用于启动完整应用进程并测量启动性能。
+
+ 架构与依赖：
+ 测试通过 XCTest 的 XCUIApplication 驱动已构建的 iosApp；现有代码仅搭好冒烟测试
+ 与性能测量生命周期，尚未对具体业务流程编写断言。
+ */
+
 import XCTest
 
 class appNameUITests: XCTestCase {

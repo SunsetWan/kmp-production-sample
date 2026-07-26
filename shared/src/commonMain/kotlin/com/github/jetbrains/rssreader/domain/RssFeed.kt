@@ -1,3 +1,12 @@
+/*
+ * Purpose: Models RSS channels, posts, images, and Media RSS extensions shared by every platform.
+ * Architecture / dependencies: XML and kotlinx.serialization annotations drive network decoding and
+ * JSON caching; FeedStore and Compose/SwiftUI presentation consume these models and image helpers.
+ *
+ * 用途：定义各平台共用的 RSS 频道、文章、图片与 Media RSS 扩展领域模型。
+ * 架构与依赖：XML 与 kotlinx.serialization 注解同时服务网络解析和 JSON 缓存；FeedStore、
+ * Compose 与 SwiftUI 展示层都会消费这些模型及其图片提取辅助方法。
+ */
 package com.github.jetbrains.rssreader.domain
 
 import kotlinx.serialization.Contextual

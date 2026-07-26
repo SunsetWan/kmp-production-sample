@@ -6,6 +6,22 @@
 //  Copyright © 2020 orgName. All rights reserved.
 //
 
+/*
+ Purpose:
+ Renders one RSS feed summary with its channel image, title, and description.
+
+ Architecture / Dependencies:
+ Receives the KMP-exported RssFeed model from FeedsList, loads channel artwork through URLImage,
+ and uses String.decodeHtmlEntities() before presenting shared-model text in SwiftUI.
+
+ 用途：
+ 展示一条 RSS 订阅源摘要，包括频道图标、标题和说明。
+
+ 架构与依赖：
+ 数据来自 RssReader framework 导出的 RssFeed，由 FeedsList 创建本行视图；图片交给
+ URLImage 加载，shared 模型中的 HTML 文本则先经 String 扩展解码后再交给 SwiftUI。
+ */
+
 import SwiftUI
 import RssReader
 import URLImage

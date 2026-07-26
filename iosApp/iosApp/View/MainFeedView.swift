@@ -1,3 +1,21 @@
+/*
+ Purpose:
+ Implements the primary iOS feed screen: article listing, refresh progress, and feed selection.
+
+ Architecture / Dependencies:
+ As a ConnectedView, derives props from KMP FeedState and translates UI events into
+ FeedAction.Refresh and FeedAction.SelectFeed. RootView hosts it; it renders PostRow values,
+ uses URLImage in the picker, and navigates to FeedsList through NavigationLazyView.
+
+ 用途：
+ 实现 iOS 端的主订阅流页面，负责文章列表、刷新状态与订阅源筛选。
+
+ 架构与依赖：
+ 页面通过 ConnectedView 从 KMP FeedState 派生展示数据，并把刷新、切换订阅源的操作
+ 转换为 FeedAction。RootView 承载该页面；文章由 PostRow 展示，选择器图片依赖
+ URLImage，订阅管理入口则通过 NavigationLazyView 跳转到 FeedsList。
+ */
+
 import SwiftUI
 import RssReader
 import URLImage

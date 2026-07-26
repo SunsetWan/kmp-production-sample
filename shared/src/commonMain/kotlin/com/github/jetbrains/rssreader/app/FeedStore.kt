@@ -1,3 +1,12 @@
+/*
+ * Purpose: Implements the RSS feature's state, actions, one-off effects, and Redux-style state machine.
+ * Architecture / dependencies: Coordinates asynchronous RssReader operations on the main dispatcher;
+ * shared Compose screens observe it directly, while iOS consumes it through CFlow adapters.
+ *
+ * 用途：实现 RSS 功能的状态、动作、一次性副作用以及 Redux 风格的状态机。
+ * 架构与依赖：它在主调度器上协调 RssReader 的异步读写；共享 Compose 页面直接观察该 Store，
+ * iOS 则通过 CFlow 适配器订阅同一套状态与错误事件。
+ */
 package com.github.jetbrains.rssreader.app
 
 import com.github.jetbrains.rssreader.core.RssReader

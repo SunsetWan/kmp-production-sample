@@ -1,3 +1,12 @@
+/*
+ * Purpose: Serves as the Android process-level application and dependency-composition root.
+ * Architecture / dependencies: Starts Koin with the platform RssReader and shared FeedStore, then
+ * schedules WorkManager refreshes; AppActivity and RefreshWorker consume this initialized graph.
+ *
+ * 用途：作为 Android 进程级 Application，同时承担依赖组装入口的职责。
+ * 架构与依赖：这里用平台版 RssReader 和共享 FeedStore 启动 Koin，再安排 WorkManager 定时刷新；
+ * AppActivity 与 RefreshWorker 都依赖这套已经初始化的对象图。
+ */
 package com.github.jetbrains.rssreader
 
 import android.app.Application

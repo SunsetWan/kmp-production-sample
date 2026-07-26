@@ -1,3 +1,12 @@
+/*
+ * Purpose: Builds the iOS dependency graph and exposes shared services to Swift.
+ * Architecture / dependencies: Uses NSURLSession-backed Ktor, NSUserDefaults storage, serialization,
+ * RssReader, and FeedStore in Koin; the Swift app initializes Koin and resolves services via KoinHelper.
+ *
+ * 用途：组装 iOS 端依赖图，并向 Swift 暴露共享业务服务。
+ * 架构与依赖：这里把 NSURLSession 驱动的 Ktor、NSUserDefaults 存储、序列化、RssReader 与
+ * FeedStore 注册进 Koin；Swift 应用先初始化容器，再通过 KoinHelper 取得服务。
+ */
 package com.github.jetbrains.rssreader
 
 import com.github.jetbrains.rssreader.app.FeedStore

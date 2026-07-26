@@ -1,3 +1,12 @@
+/*
+ * Purpose: Configures the Compose Desktop JVM application and its native installers.
+ * Architecture / dependencies: Consumes the shared KMP module, supplies Swing coroutine support, and
+ * declares the desktop entry point used to package DMG, MSI, and DEB distributions.
+ *
+ * 用途：配置 Compose Desktop 的 JVM 应用以及各操作系统的原生安装包。
+ * 架构与依赖：桌面端复用 shared KMP 模块，补充 Swing 协程支持，并声明生成 DMG、MSI 与 DEB
+ * 安装包时使用的应用入口。
+ */
 import org.jetbrains.compose.desktop.application.dsl.TargetFormat
 
 plugins {

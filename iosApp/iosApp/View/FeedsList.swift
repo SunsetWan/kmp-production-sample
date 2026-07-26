@@ -6,6 +6,24 @@
 //  Copyright © 2020 orgName. All rights reserved.
 //
 
+/*
+ Purpose:
+ Presents the default and user-added feeds and lets the user add or remove subscriptions.
+
+ Architecture / Dependencies:
+ As a ConnectedView, maps shared FeedState into display props and dispatches FeedAction.Add/Delete
+ back to FeedStore. It is reached from MainFeedView and composes FeedRow plus the TextAlert UIKit
+ bridge for URL entry.
+
+ 用途：
+ 展示内置与用户添加的订阅源，并提供新增、删除订阅的交互。
+
+ 架构与依赖：
+ 页面遵循 ConnectedView，把 shared 的 FeedState 整理成视图数据，再将新增或删除操作
+ 转成 FeedAction 交回 FeedStore。它由 MainFeedView 导航进入，并组合 FeedRow 与
+ TextAlert 输入弹窗完成订阅源管理。
+ */
+
 import SwiftUI
 import RssReader
 

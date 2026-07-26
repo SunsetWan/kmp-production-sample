@@ -4,6 +4,24 @@
 //  Created by Chris Eidhof on 20.04.20.
 //  Copyright © 2020 objc.io. All rights reserved.
 //
+
+/*
+ Purpose:
+ Adds a reusable SwiftUI text-entry alert for collecting values such as a new feed URL.
+
+ Architecture / Dependencies:
+ Bridges SwiftUI and UIKit with UIViewControllerRepresentable, UIHostingController, and
+ UIAlertController. FeedsList consumes the custom View.alert modifier and receives the submitted
+ text through TextAlert's callback.
+
+ 用途：
+ 为 SwiftUI 补充一个可输入文本的弹窗，当前用于收集用户新增的 RSS 地址。
+
+ 架构与依赖：
+ 通过 UIViewControllerRepresentable 把 UIKit 的 UIAlertController 嵌入 SwiftUI，
+ 并用 TextAlert 回调传出输入结果；FeedsList 通过自定义 alert 修饰器使用这套能力。
+ */
+
 import SwiftUI
 import UIKit
 

@@ -1,3 +1,12 @@
+/*
+ * Purpose: Defines navigation destinations, the shared app bar, and top-level feed screens.
+ * Architecture / dependencies: Koin injects FeedStore into screen boundaries; MainScreen coordinates
+ * initial/forced refresh and external links, while RssReaderApp owns navigation between destinations.
+ *
+ * 用途：定义导航目的地、共享顶部栏以及订阅功能的顶层页面。
+ * 架构与依赖：页面边界通过 Koin 取得 FeedStore；MainScreen 负责首次与手动刷新以及打开外部链接，
+ * RssReaderApp 则管理各目的地之间的导航。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.material.icons.Icons

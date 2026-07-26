@@ -1,3 +1,12 @@
+/*
+ * Purpose: Configures the installable Android application, its variants, signing, and runtime libraries.
+ * Architecture / dependencies: Packages the Android composition root and Compose UI, consumes the
+ * shared KMP module, and adds Android-only lifecycle, WorkManager, Koin, and coroutine integrations.
+ *
+ * 用途：配置可安装的 Android 应用，包括版本变体、签名方式以及运行时依赖。
+ * 架构与依赖：该模块打包 Android 端的组装入口与 Compose UI，复用 shared KMP 模块，并补充
+ * 生命周期、WorkManager、Koin 和 Android 协程等平台能力。
+ */
 import com.android.build.gradle.internal.cxx.configure.gradleLocalProperties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 

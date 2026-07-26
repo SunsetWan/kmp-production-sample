@@ -6,6 +6,24 @@
 //  Copyright © 2020 orgName. All rights reserved.
 //
 
+/*
+ Purpose:
+ Defines the iOS application entry point and the SwiftUI-facing adapter for the shared feed store.
+
+ Architecture / Dependencies:
+ Starts the KMP Koin graph through RssReader, resolves FeedStore, and converts its state and
+ side-effect flows into ObservableObject publications. ConnectedView and StoreConnector are
+ consumed by the feature screens to map shared FeedState into view props and dispatch FeedAction.
+
+ 用途：
+ 这里既是 iOS 应用的启动入口，也是 shared 状态管理接入 SwiftUI 的适配层。
+
+ 架构与依赖：
+ 文件通过 RssReader framework 初始化 Koin、取得 FeedStore，并把 Kotlin Flow 暴露成
+ ObservableObject 的可观察状态。各功能页面再借助 ConnectedView 和 StoreConnector
+ 将 FeedState 转成页面所需数据，并把用户操作送回 shared 层。
+ */
+
 import Foundation
 import SwiftUI
 import RssReader

@@ -1,3 +1,12 @@
+/*
+ * Purpose: Provides the shared use-case service for listing, refreshing, adding, and deleting feeds.
+ * Architecture / dependencies: Orchestrates FeedLoader, FeedStorage, and default-feed Settings; FeedStore
+ * and Android background work consume this API while concurrent refreshes run in structured coroutines.
+ *
+ * 用途：提供读取、刷新、新增与删除订阅源的跨平台用例服务。
+ * 架构与依赖：它协调 FeedLoader、FeedStorage 和默认订阅策略；FeedStore 与 Android 后台任务复用
+ * 这套 API，批量刷新则通过结构化协程并发执行。
+ */
 package com.github.jetbrains.rssreader.core
 
 import com.github.jetbrains.rssreader.Settings

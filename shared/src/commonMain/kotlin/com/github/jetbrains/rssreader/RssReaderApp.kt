@@ -1,3 +1,12 @@
+/*
+ * Purpose: Defines the shared Compose application shell, navigation graph, and global error snackbar.
+ * Architecture / dependencies: Android and desktop hosts call this root composable; it resolves
+ * FeedStore from Koin and routes between the main feed and feed-management screens.
+ *
+ * 用途：定义跨平台 Compose 应用外壳、页面导航以及统一的错误提示条。
+ * 架构与依赖：Android 与桌面宿主从这个根组件进入界面；它通过 Koin 取得 FeedStore，并在主信息流
+ * 和订阅管理页面之间完成路由。
+ */
 package com.github.jetbrains.rssreader
 
 import androidx.compose.foundation.layout.WindowInsets

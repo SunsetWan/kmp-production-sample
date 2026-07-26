@@ -1,3 +1,13 @@
+/*
+ * Purpose: Displays feed avatars, the aggregate "all feeds" choice, and the edit affordance.
+ * Architecture / dependencies: Reusable Compose components consume RssFeed metadata and Coil images;
+ * MainFeed supplies selection and click behavior for filter icons, while FeedList embeds a
+ * non-interactive feed avatar inside the clickable row that opens delete confirmation.
+ *
+ * 用途：展示订阅头像、“全部订阅”入口以及编辑按钮。
+ * 架构与依赖：这些可复用 Compose 组件读取 RssFeed 元数据并借助 Coil 加载图片；MainFeed 为筛选
+ * 图标提供选中状态与点击行为，FeedList 则把不可交互的头像放进负责触发删除确认的可点击列表行。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.foundation.Image

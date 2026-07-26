@@ -1,3 +1,12 @@
+/*
+ * Purpose: Supplies isolated Compose previews and representative in-memory RSS fixtures.
+ * Architecture / dependencies: Exercises AppTheme, FeedItem, PostItem, and FeedIcon at design time
+ * without networking, storage, Koin, or a running platform application.
+ *
+ * 用途：提供独立的 Compose 预览以及具有代表性的内存 RSS 测试数据。
+ * 架构与依赖：设计阶段可直接检查 AppTheme、FeedItem、PostItem 与 FeedIcon，无需启动平台应用，
+ * 也不依赖网络、持久化或 Koin。
+ */
 @file:Suppress("DEPRECATION")
 
 package com.github.jetbrains.rssreader.ui

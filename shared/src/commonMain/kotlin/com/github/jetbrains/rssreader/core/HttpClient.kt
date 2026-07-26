@@ -1,3 +1,12 @@
+/*
+ * Purpose: Creates the shared Ktor client configuration used to download and decode RSS XML.
+ * Architecture / dependencies: Installs XML content negotiation and optional Napier-backed logging;
+ * each target supplies its engine dependency, and platform composition roots inject the client into FeedLoader.
+ *
+ * 用途：创建跨平台 Ktor Client 配置，用于下载并解析 RSS XML。
+ * 架构与依赖：这里安装 XML 内容协商和可选的 Napier 日志；具体网络引擎由各 target 提供，平台组装
+ * 入口再把客户端注入 FeedLoader。
+ */
 package com.github.jetbrains.rssreader.core
 
 import io.github.aakira.napier.Napier

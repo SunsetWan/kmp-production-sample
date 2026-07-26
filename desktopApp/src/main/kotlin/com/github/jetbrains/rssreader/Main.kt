@@ -1,3 +1,13 @@
+/*
+ * Purpose: Boots the desktop RSS reader and opens its Compose application window.
+ * Architecture / dependencies: Acts as the JVM composition root by wiring Ktor, process-local
+ * PropertiesSettings storage, RssReader, and FeedStore in Koin before delegating UI rendering to
+ * shared RssReaderApp.
+ *
+ * 用途：启动桌面版 RSS 阅读器并创建 Compose 应用窗口。
+ * 架构与依赖：这里是 JVM 端的依赖组装入口，把 Ktor、仅在进程内保存的 PropertiesSettings、
+ * RssReader 与 FeedStore 注册进 Koin，之后把界面渲染交给 shared 模块的 RssReaderApp。
+ */
 package com.github.jetbrains.rssreader
 
 import androidx.compose.ui.window.Window

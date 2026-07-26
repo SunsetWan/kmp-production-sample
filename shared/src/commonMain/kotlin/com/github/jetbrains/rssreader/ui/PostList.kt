@@ -1,3 +1,12 @@
+/*
+ * Purpose: Renders a scrollable list of RSS post cards and their optional remote images.
+ * Architecture / dependencies: Consumes shared Item models and Coil, exposes post selection upward,
+ * and is hosted by MainFeed with a shared LazyListState for filter-driven scroll resets.
+ *
+ * 用途：渲染可滚动的 RSS 文章卡片列表以及可选的远程图片。
+ * 架构与依赖：它读取共享 Item 模型并使用 Coil 加载图片，点击事件继续向上传递；MainFeed 提供同一个
+ * LazyListState，以便切换订阅筛选时回到列表顶部。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.foundation.clickable

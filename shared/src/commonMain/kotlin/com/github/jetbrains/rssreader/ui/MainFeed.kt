@@ -1,3 +1,12 @@
+/*
+ * Purpose: Composes the main reading view, post list, and feed-selection bottom strip.
+ * Architecture / dependencies: Derives visible posts from FeedStore state, dispatches feed selection,
+ * and delegates post rendering to PostList; MainScreen supplies navigation and URL-opening callbacks.
+ *
+ * 用途：组合主阅读页面，包括文章列表与底部订阅筛选条。
+ * 架构与依赖：它从 FeedStore 状态推导当前文章、发送订阅选择 action，并把文章展示交给 PostList；
+ * MainScreen 则注入导航和打开链接的行为。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.foundation.layout.Column

@@ -1,3 +1,12 @@
+/*
+ * Purpose: Presents the feed-management screen for adding and removing subscriptions.
+ * Architecture / dependencies: Observes FeedStore state, renders domain feeds, owns dialog UI state,
+ * and dispatches Add/Delete actions; FeedListScreen injects and hosts this feature.
+ *
+ * 用途：实现管理订阅源的页面，包括列表展示、新增与删除操作。
+ * 架构与依赖：它观察 FeedStore 状态、渲染领域模型、维护弹窗界面状态，并发送 Add/Delete action；
+ * FeedListScreen 负责注入 Store 并承载这一功能。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.foundation.Image

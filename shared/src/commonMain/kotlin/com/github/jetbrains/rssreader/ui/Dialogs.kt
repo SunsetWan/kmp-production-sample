@@ -1,3 +1,12 @@
+/*
+ * Purpose: Renders the add-feed form and delete-feed confirmation dialogs.
+ * Architecture / dependencies: AddFeedDialog owns only local text-entry state; both dialogs report
+ * confirmation and dismissal through callbacks, while FeedList translates them into FeedStore actions.
+ *
+ * 用途：渲染新增订阅表单与删除订阅确认弹窗。
+ * 架构与依赖：AddFeedDialog 只维护本地文本输入状态；两个弹窗都通过回调上报确认与关闭事件，
+ * 不直接修改业务状态，FeedList 再把这些回调转换为 FeedStore action。
+ */
 package com.github.jetbrains.rssreader.ui
 
 import androidx.compose.foundation.background

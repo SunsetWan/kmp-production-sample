@@ -1,3 +1,12 @@
+/*
+ * Purpose: Builds the shared Kotlin Multiplatform library for Android, iOS, and desktop JVM.
+ * Architecture / dependencies: Defines source-set libraries, publishes a static RssReader framework
+ * to Xcode, exposes Koin to native consumers, and generates the shared Compose resource API.
+ *
+ * 用途：将共享代码构建为 Android、iOS 和桌面 JVM 都能使用的 Kotlin Multiplatform 库。
+ * 架构与依赖：这里配置各 source set 的依赖，向 Xcode 输出静态 RssReader framework，
+ * 向原生调用方暴露 Koin，并生成跨平台 Compose 资源访问 API。
+ */
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
